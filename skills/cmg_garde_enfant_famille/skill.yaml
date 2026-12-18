@@ -1,0 +1,5 @@
+name: "cmg_garde_enfant_famille"
+title: "CMG et garde d'enfant par un proche"
+description: "Explique le CMG quand un proche garde l'enfant, avec conditions, démarches Caf et Pajemploi, exemple chiffré et cumul crédit d'impôt, ou en fait une vidéo courte."
+category: "Work and knowledge"
+include_in_prompt: true

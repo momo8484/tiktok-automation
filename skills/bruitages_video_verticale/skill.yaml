@@ -1,0 +1,5 @@
+name: "bruitages_video_verticale"
+title: "Bruitages pour vidéo verticale"
+description: "Ponctue une vidéo verticale explicative avec des bruitages rares et synchronisés aux transitions, chiffres et révélations, sans couvrir la voix off."
+category: "Work and knowledge"
+include_in_prompt: true
